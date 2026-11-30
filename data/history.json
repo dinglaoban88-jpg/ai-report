@@ -10312,5 +10312,23 @@
     "url": "https://www.producthunt.com/products/deskvac",
     "source": "Product Hunt",
     "date": "2026-11-29"
+  },
+  {
+    "name": "Luminar Neo AI",
+    "url": "https://github.com/stackplus577/luminar-neo-ai",
+    "source": "GitHub",
+    "date": "2026-11-30"
+  },
+  {
+    "name": "AdCtrl",
+    "url": "https://www.producthunt.com/products/adctrl",
+    "source": "Product Hunt",
+    "date": "2026-11-30"
+  },
+  {
+    "name": "Appstore for your AI (that also checks for malware)",
+    "url": "https://calyban.com/",
+    "source": "Hacker News",
+    "date": "2026-11-30"
   }
 ]
