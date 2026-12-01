@@ -10366,5 +10366,23 @@
     "url": "https://github.com/brianlee0113/hire-your-mck",
     "source": "Hacker News",
     "date": "2026-12-01"
+  },
+  {
+    "name": "Wrap",
+    "url": "https://www.producthunt.com/products/wrap-for-mac",
+    "source": "Product Hunt",
+    "date": "2026-12-01"
+  },
+  {
+    "name": "Tably",
+    "url": "https://www.producthunt.com/products/tably-5",
+    "source": "Product Hunt",
+    "date": "2026-12-01"
+  },
+  {
+    "name": "FleetML – canary rollouts and automatic rollback for on-device ML",
+    "url": "https://fleetml.dev/",
+    "source": "Hacker News",
+    "date": "2026-12-01"
   }
 ]
