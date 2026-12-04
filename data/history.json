@@ -10420,5 +10420,23 @@
     "url": "https://www.producthunt.com/products/rea-cloud",
     "source": "Product Hunt",
     "date": "2026-12-02"
+  },
+  {
+    "name": "Faraday for iPhone",
+    "url": "https://www.producthunt.com/products/faraday-4",
+    "source": "Product Hunt",
+    "date": "2026-12-04"
+  },
+  {
+    "name": "Backdrop",
+    "url": "https://www.producthunt.com/products/backdrop",
+    "source": "Product Hunt",
+    "date": "2026-12-04"
+  },
+  {
+    "name": "Who owes whom in the AI buildout, mapped from SEC filings",
+    "url": "https://data.beetl.io/ai-bubble/",
+    "source": "Hacker News",
+    "date": "2026-12-04"
   }
 ]
