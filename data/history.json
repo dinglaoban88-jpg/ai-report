@@ -10438,5 +10438,23 @@
     "url": "https://data.beetl.io/ai-bubble/",
     "source": "Hacker News",
     "date": "2026-12-04"
+  },
+  {
+    "name": "Capstacker",
+    "url": "https://www.producthunt.com/products/capstacker",
+    "source": "Product Hunt",
+    "date": "2026-12-04"
+  },
+  {
+    "name": "QED – turn Claude Code into a math researcher with a formal toolchain",
+    "url": "https://github.com/ObservedObserver/QED",
+    "source": "Hacker News",
+    "date": "2026-12-04"
+  },
+  {
+    "name": "Muse Charm",
+    "url": "https://www.producthunt.com/products/meta",
+    "source": "Product Hunt",
+    "date": "2026-12-04"
   }
 ]
