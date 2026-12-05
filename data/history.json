@@ -10480,5 +10480,23 @@
     "url": "https://compunity.ai/",
     "source": "Hacker News",
     "date": "2026-12-05"
+  },
+  {
+    "name": "Excalideo",
+    "url": "https://www.producthunt.com/products/excalideo",
+    "source": "Product Hunt",
+    "date": "2026-12-05"
+  },
+  {
+    "name": "AgentKit – Sandboxing AI agents with Linux namespaces",
+    "url": "https://github.com/Zivora-Logic-Ventures/agentkit-cli",
+    "source": "Hacker News",
+    "date": "2026-12-05"
+  },
+  {
+    "name": "AsoX",
+    "url": "https://www.producthunt.com/products/asox",
+    "source": "Product Hunt",
+    "date": "2026-12-05"
   }
 ]
