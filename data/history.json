@@ -10606,5 +10606,23 @@
     "url": "https://github.com/ixchio/nakedeye",
     "source": "Hacker News",
     "date": "2026-12-08"
+  },
+  {
+    "name": "Kindle Author Notes",
+    "url": "https://www.producthunt.com/products/kindle-2026",
+    "source": "Product Hunt",
+    "date": "2026-12-09"
+  },
+  {
+    "name": "Fencer Intel",
+    "url": "https://www.producthunt.com/products/fencer-intel",
+    "source": "Product Hunt",
+    "date": "2026-12-09"
+  },
+  {
+    "name": "Trained a 2B LLM for multilingual grammar checking",
+    "url": "https://github.com/arnaudsm/Relecture",
+    "source": "Hacker News",
+    "date": "2026-12-09"
   }
 ]
