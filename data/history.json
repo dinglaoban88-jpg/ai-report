@@ -10642,5 +10642,23 @@
     "url": "https://github.com/DominikScholz/walzer",
     "source": "GitHub",
     "date": "2026-12-09"
+  },
+  {
+    "name": "Dicta",
+    "url": "https://www.producthunt.com/products/dicta-2",
+    "source": "Product Hunt",
+    "date": "2026-12-10"
+  },
+  {
+    "name": "Mouthfle",
+    "url": "https://mouthfle.hahamoment.dev/",
+    "source": "Hacker News",
+    "date": "2026-12-10"
+  },
+  {
+    "name": "SafeSpelling",
+    "url": "https://www.toolify.ai/tool/safespelling",
+    "source": "Toolify",
+    "date": "2026-12-10"
   }
 ]
