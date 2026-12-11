@@ -10696,5 +10696,23 @@
     "url": "https://www.producthunt.com/products/clarify-6",
     "source": "Product Hunt",
     "date": "2026-12-11"
+  },
+  {
+    "name": "SKYWALL",
+    "url": "https://www.producthunt.com/products/skywall-2",
+    "source": "Product Hunt",
+    "date": "2026-12-11"
+  },
+  {
+    "name": "frugl",
+    "url": "https://www.producthunt.com/products/frugl-3",
+    "source": "Product Hunt",
+    "date": "2026-12-11"
+  },
+  {
+    "name": "Kage Gate – AST sanitizer and SAST non-suppression gate for LLM audits",
+    "url": "https://github.com/phobetor-ops/kage-gate",
+    "source": "Hacker News",
+    "date": "2026-12-11"
   }
 ]
