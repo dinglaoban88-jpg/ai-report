@@ -10768,5 +10768,23 @@
     "url": "https://cribbinsb.github.io/nanocodec/",
     "source": "Hacker News",
     "date": "2026-12-13"
+  },
+  {
+    "name": "LockView",
+    "url": "https://www.producthunt.com/products/lockview",
+    "source": "Product Hunt",
+    "date": "2026-12-13"
+  },
+  {
+    "name": "CabinCRM",
+    "url": "https://www.producthunt.com/products/cabincrm",
+    "source": "Product Hunt",
+    "date": "2026-12-13"
+  },
+  {
+    "name": "LLM VRAM and Decode Roofline Calculator (Presets and HF Config.json)",
+    "url": "https://www.educatum.com/tools/llm-vram-calculator/",
+    "source": "Hacker News",
+    "date": "2026-12-13"
   }
 ]
