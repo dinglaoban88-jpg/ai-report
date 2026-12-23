@@ -11092,5 +11092,23 @@
     "url": "https://www.producthunt.com/products/cape-2",
     "source": "Product Hunt",
     "date": "2026-12-22"
+  },
+  {
+    "name": "Hinode",
+    "url": "https://www.producthunt.com/products/hinode",
+    "source": "Product Hunt",
+    "date": "2026-12-23"
+  },
+  {
+    "name": "Nedo agnostic, neural cloth deformer ported for any GPU",
+    "url": "https://github.com/amarcheschi/nedo_agnostic",
+    "source": "Hacker News",
+    "date": "2026-12-23"
+  },
+  {
+    "name": "tastelab",
+    "url": "https://www.producthunt.com/products/tastelab-2",
+    "source": "Product Hunt",
+    "date": "2026-12-23"
   }
 ]
