@@ -11122,5 +11122,23 @@
     "url": "https://www.producthunt.com/products/string-3",
     "source": "Product Hunt",
     "date": "2026-12-23"
+  },
+  {
+    "name": "Speechless",
+    "url": "https://www.producthunt.com/products/speechless-2",
+    "source": "Product Hunt",
+    "date": "2026-12-24"
+  },
+  {
+    "name": "Devin for iPhone and iPad",
+    "url": "https://www.producthunt.com/products/devin-by-cognition",
+    "source": "Product Hunt",
+    "date": "2026-12-24"
+  },
+  {
+    "name": "Tracking HN sentiment on AI labs and their models",
+    "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+    "source": "Hacker News",
+    "date": "2026-12-24"
   }
 ]
