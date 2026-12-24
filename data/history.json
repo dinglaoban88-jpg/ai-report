@@ -11140,5 +11140,23 @@
     "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
     "source": "Hacker News",
     "date": "2026-12-24"
+  },
+  {
+    "name": "Tesla Dive",
+    "url": "https://www.producthunt.com/products/tesla-dive",
+    "source": "Product Hunt",
+    "date": "2026-12-24"
+  },
+  {
+    "name": "MusicXML Singer",
+    "url": "https://www.producthunt.com/products/musicxml-singer",
+    "source": "Product Hunt",
+    "date": "2026-12-24"
+  },
+  {
+    "name": "Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+    "url": "https://github.com/erfanzar/inferrex",
+    "source": "Hacker News",
+    "date": "2026-12-24"
   }
 ]
