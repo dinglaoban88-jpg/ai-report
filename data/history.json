@@ -11176,5 +11176,23 @@
     "url": "https://megachef.ai",
     "source": "Hacker News",
     "date": "2026-12-25"
+  },
+  {
+    "name": "Stream My Drone",
+    "url": "https://www.producthunt.com/products/dji-live-bridge",
+    "source": "Product Hunt",
+    "date": "2026-12-25"
+  },
+  {
+    "name": "Colleo",
+    "url": "https://colleo.ideastone.tech/",
+    "source": "Hacker News",
+    "date": "2026-12-25"
+  },
+  {
+    "name": "Shredproof – how many words a no-AI solver recovers per shredder level",
+    "url": "https://thewingthewong.github.io/shredproof/web/",
+    "source": "Hacker News",
+    "date": "2026-12-25"
   }
 ]
