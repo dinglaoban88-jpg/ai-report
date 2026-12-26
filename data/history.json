@@ -11212,5 +11212,23 @@
     "url": "https://rickshawbench.com/",
     "source": "Hacker News",
     "date": "2026-12-26"
+  },
+  {
+    "name": "Clothes Swap",
+    "url": "https://swaptryon.com/",
+    "source": "Hacker News",
+    "date": "2026-12-26"
+  },
+  {
+    "name": "NOdP2P",
+    "url": "https://nodp2p.eu/",
+    "source": "Hacker News",
+    "date": "2026-12-26"
+  },
+  {
+    "name": "Bun 1.5",
+    "url": "https://www.producthunt.com/products/bun-4",
+    "source": "Product Hunt",
+    "date": "2026-12-26"
   }
 ]
