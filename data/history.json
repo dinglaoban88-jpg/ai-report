@@ -11248,5 +11248,23 @@
     "url": "https://www.producthunt.com/products/stitch-by-google",
     "source": "Product Hunt",
     "date": "2026-12-27"
+  },
+  {
+    "name": "Jade",
+    "url": "https://github.com/ianchitdas/Jade",
+    "source": "Hacker News",
+    "date": "2026-12-27"
+  },
+  {
+    "name": "Neutrino-2",
+    "url": "https://www.producthunt.com/products/neutrino-2",
+    "source": "Product Hunt",
+    "date": "2026-12-27"
+  },
+  {
+    "name": "I remade Rust Legacy (2015) in Rust using AI",
+    "url": "https://rustinrust.com/",
+    "source": "Hacker News",
+    "date": "2026-12-27"
   }
 ]
