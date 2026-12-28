@@ -11284,5 +11284,23 @@
     "url": "https://versyx.digital/versyxdesk/",
     "source": "Hacker News",
     "date": "2026-12-28"
+  },
+  {
+    "name": "Grind",
+    "url": "https://www.producthunt.com/products/grind-4",
+    "source": "Product Hunt",
+    "date": "2026-12-28"
+  },
+  {
+    "name": "FitCheck – estimate which local AI models your GPU can run",
+    "url": "https://redlinecortex.itch.io/fitcheck",
+    "source": "Hacker News",
+    "date": "2026-12-28"
+  },
+  {
+    "name": "hawerjamon/gpt-pojia",
+    "url": "https://github.com/hawerjamon/gpt-pojia",
+    "source": "GitHub",
+    "date": "2026-12-28"
   }
 ]
