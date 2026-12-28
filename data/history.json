@@ -11266,5 +11266,23 @@
     "url": "https://rustinrust.com/",
     "source": "Hacker News",
     "date": "2026-12-27"
+  },
+  {
+    "name": "Tower of HN",
+    "url": "https://www.producthunt.com/products/tower-of-hn",
+    "source": "Product Hunt",
+    "date": "2026-12-28"
+  },
+  {
+    "name": "Traversal: Remote Desktop",
+    "url": "https://www.producthunt.com/products/traversal-remote-desktop",
+    "source": "Product Hunt",
+    "date": "2026-12-28"
+  },
+  {
+    "name": "VersyxDesk – Remote desktop, built for humans and AI",
+    "url": "https://versyx.digital/versyxdesk/",
+    "source": "Hacker News",
+    "date": "2026-12-28"
   }
 ]
