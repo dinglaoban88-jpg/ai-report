@@ -11374,5 +11374,23 @@
     "url": "https://www.producthunt.com/products/tesser-2",
     "source": "Product Hunt",
     "date": "2026-12-30"
+  },
+  {
+    "name": "CPM-o Desktop",
+    "url": "https://www.producthunt.com/products/minicpm-4-0",
+    "source": "Product Hunt",
+    "date": "2026-12-31"
+  },
+  {
+    "name": "AI USB Hub",
+    "url": "https://www.producthunt.com/products/ai-usb-hub",
+    "source": "Product Hunt",
+    "date": "2026-12-31"
+  },
+  {
+    "name": "LLM Inference on a VAX",
+    "url": "https://github.com/dboreham/vaxllm",
+    "source": "Hacker News",
+    "date": "2026-12-31"
   }
 ]
