@@ -11422,5 +11422,23 @@
     "url": "https://sciencesignals.com/",
     "source": "Hacker News",
     "date": "2027-01-01"
+  },
+  {
+    "name": "mindmirror",
+    "url": "https://www.producthunt.com/products/mindmirror-4",
+    "source": "Product Hunt",
+    "date": "2027-01-01"
+  },
+  {
+    "name": "Xiaomi-Robotics-2",
+    "url": "https://www.producthunt.com/products/xiaomi",
+    "source": "Product Hunt",
+    "date": "2027-01-01"
+  },
+  {
+    "name": "Build a website in Blood or C++ in one file (with an AI agent)",
+    "url": "https://github.com/skprasad-korture/blood-cpp-website-kit",
+    "source": "Hacker News",
+    "date": "2027-01-01"
   }
 ]
