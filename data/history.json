@@ -11458,5 +11458,23 @@
     "url": "https://github.com/dockazor/agent-presets",
     "source": "Hacker News",
     "date": "2027-01-02"
+  },
+  {
+    "name": "Spotter",
+    "url": "https://www.producthunt.com/products/spotter-7",
+    "source": "Product Hunt",
+    "date": "2027-01-02"
+  },
+  {
+    "name": "AI still sucks at editing long form. We Fixed that",
+    "url": "https://www.autoeditor.app/",
+    "source": "Hacker News",
+    "date": "2027-01-02"
+  },
+  {
+    "name": "Fluid",
+    "url": "https://www.producthunt.com/products/fluid-8",
+    "source": "Product Hunt",
+    "date": "2027-01-02"
   }
 ]
